@@ -23,6 +23,7 @@ export default class Sidebar extends Component {
                   <li><a href="#projects" data-nav-section="projects">Projects</a></li>
                   <li><a href="#workandresearch" data-nav-section="workandresearch">Work, School and Research</a></li>
                   <li><a href="#certifications" data-nav-section="certifications">Certifications</a></li>
+                  <li><a href="#automationStatus" data-nav-section="automationStatus">Automation Status</a></li>
                   <li className="donate-dropdown">
                     <a href="#donate" data-nav-section="donate" className="donate-toggle">Donate</a>
                     <ul className="donate-submenu">

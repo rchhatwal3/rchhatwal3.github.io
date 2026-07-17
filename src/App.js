@@ -7,6 +7,7 @@ import Skills from './components/skills.jsx'
 import WorkandResearch from './components/workandresearch.jsx'
 import Projects from './components/projects.jsx'
 import Certifications from './components/certifications.jsx'
+import AutomationStatus from './components/automationStatus.jsx'
 import Footer from './components/footer.jsx'
 
 class App extends Component {
@@ -22,6 +23,7 @@ class App extends Component {
           <Projects></Projects>
 					<WorkandResearch></WorkandResearch>
           <Certifications></Certifications>
+          <AutomationStatus></AutomationStatus>
           <Footer></Footer>
           	</div>
       	</div>
