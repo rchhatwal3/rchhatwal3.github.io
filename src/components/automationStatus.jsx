@@ -57,8 +57,8 @@ export default class AutomationStatus extends Component {
 
     // Initial load: one SELECT to populate current state.
     this.supabase
-      .from('automation_health')
-      .select('name, status, last_run, last_result, next_run')
+      .from('automation_health_public')
+      .select('name, status, last_run')
       .then(({ data, error }) => {
         if (!error && data && data.length) {
           this.setState({ reports: data.map(mapRow) })
@@ -70,7 +70,7 @@ export default class AutomationStatus extends Component {
       .channel('automation_health_changes')
       .on(
         'postgres_changes',
-        { event: '*', schema: 'public', table: 'automation_health' },
+        { event: '*', schema: 'public', table: 'automation_health_public' },
         (payload) => {
           this.setState((prev) => ({ reports: applyChange(prev.reports, payload) }))
         }
